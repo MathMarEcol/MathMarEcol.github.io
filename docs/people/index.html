@@ -2,13 +2,16 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.32">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>People – Mathematical Marine Ecology Lab</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -36,12 +39,12 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-2fef5ea3f8957b3e4ecc936fc74692ca.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-a331e776612922e8a26c861783a558cd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-815ee49807f6a3133bf74f4630faa741.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-2ab970de8410f83e9cc605b9536b48ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-675bac9a37067a2eed313211b06dc377.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script src="../site_libs/quarto-contrib/iconify-2.1.0/iconify-icon.min.js"></script>
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
@@ -242,7 +245,8 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
-    <img src="../img/logo.png" alt="" class="navbar-logo">
+    <img src="../img/logo.png" alt="" class="navbar-logo light-content">
+    <img src="../img/logo.png" alt="" class="navbar-logo dark-content">
     </a>
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Mathematical Marine Ecology Lab</span>
@@ -336,6 +340,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#alice-pidd" id="toc-alice-pidd" class="nav-link" data-scroll-target="#alice-pidd">Alice Pidd</a></li>
   <li><a href="#jaime-restrepo" id="toc-jaime-restrepo" class="nav-link" data-scroll-target="#jaime-restrepo">Jaime Restrepo</a></li>
   <li><a href="#josh-hill" id="toc-josh-hill" class="nav-link" data-scroll-target="#josh-hill">Josh Hill</a></li>
+  <li><a href="#anna-luna-rossi" id="toc-anna-luna-rossi" class="nav-link" data-scroll-target="#anna-luna-rossi">Anna Luna Rossi</a></li>
   </ul></li>
   <li><a href="#tropimundo-students" id="toc-tropimundo-students" class="nav-link" data-scroll-target="#tropimundo-students">Tropimundo Students</a>
   <ul class="collapse">
@@ -564,6 +569,16 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </section>
+<section id="anna-luna-rossi" class="level3">
+<h3 class="anchored" data-anchor-id="anna-luna-rossi">Anna Luna Rossi</h3>
+<div class="columns">
+<div class="column" style="width:25%;">
+<p><img src="Anna.jpg" style="width: 80%; object-fit: contain"></p>
+</div><div class="column" style="width:75%;">
+<p>Anna Luna is a PhD student at the University of Queensland, part of the Ocean Conservation Team and the Mathematical Marine Ecology Lab. Her research is centered on how to integrate cumulative and interacting threats to inform marine spatial planning for shark and ray conservation globally. With an interdisciplinary background spanning terrestrial and aquatic ecology, science journalism, and fisheries science, Anna holds a BSc in Biodiversity, Ecology and Evolution from the University of Montreal and a MSc in Oceans and Fisheries from the University of British Columbia.Anna has worked as a consultant for the Sea Around Us Project and has been involved with several environmental NGOs over the years, including Reserva YLT and CPAWS-BC. She is passionate about finding solutions to maintain marine ecosystem resilience and protect top predators in our oceans.</p>
+</div>
+</div>
+</section>
 </section>
 <section id="tropimundo-students" class="level2">
 <h2 class="anchored" data-anchor-id="tropimundo-students">Tropimundo Students</h2>
@@ -687,13 +702,14 @@ ul.task-list li input[type="checkbox"] {
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
