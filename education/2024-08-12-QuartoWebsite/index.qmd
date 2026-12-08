@@ -9,6 +9,7 @@ categories:
   - academia
   - quarto
 image: quarto.png
+engine: markdown
 draft: false
 number-sections: true
 toc: true
