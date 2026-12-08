@@ -90,17 +90,6 @@ Kieran is also involved in east Antarctic regional modeling at UTAS and is an ac
 :::
 :::
 
-## Research Assistant
-### Kris Jypson Esturas
-::: columns
-::: {.column width="25%"}
-<img src="Kris.jpeg" style="width: 80%; object-fit: contain"/>
-:::
-::: {.column width="75%"}
-Kris is a budding marine ecologist with a strong interest in marine conservation, especially within the context of global climate change. He has recently finished an Erasmus Mundus Joint Master's Degree in Tropical Biodiversity and Ecosystems (TROPIMUNDO), where he graduated as the top student of his cohort and received the Best Student Award. For his masters, he has studied in different institutions across different countries in Europe: Université Libre de Bruxelles/Vrije Universiteit Brussel (Semester 1); Université de La Réunion (Semester 2); and Università degli Studi di Firenze (Semester 3). For his final semester, which is completely allocated to thesis work, he worked on a marine spatial planning project using quantitative tools with The University of Queensland.
-:::
-:::
-
 ## PhD Students
 
 ### Sharad Bayyana
@@ -231,7 +220,17 @@ Josh is an ecologist with a background in fish functional ecology and ecosystem 
 <img src="Anna.jpg" style="width: 80%; object-fit: contain"/>
 :::
 ::: {.column width="75%"}
-Anna Luna is a PhD student at the University of Queensland, part of the Ocean Conservation Team and the Mathematical Marine Ecology Lab. Her research is centered on how to integrate cumulative and interacting threats to inform marine spatial planning for shark and ray conservation globally. With an interdisciplinary background spanning terrestrial and aquatic ecology, science journalism, and fisheries science, Anna holds a BSc in Biodiversity, Ecology and Evolution from the University of Montreal and a MSc in Oceans and Fisheries from the University of British Columbia.Anna has worked as a consultant for the Sea Around Us Project and has been involved with several environmental NGOs over the years, including Reserva YLT and CPAWS-BC. She is passionate about finding solutions to maintain marine ecosystem resilience and protect top predators in our oceans. 
+Anna Luna is a PhD student at the University of Queensland, part of the Mathematical Marine Ecology Lab and the Ocean Conservation Team. Her research is centered on how to integrate cumulative and interacting threats to inform marine spatial planning for shark and ray conservation globally. With an interdisciplinary background spanning terrestrial and aquatic ecology, science journalism, and fisheries science, Anna holds a BSc in Biodiversity, Ecology and Evolution from the University of Montreal and a MSc in Oceans and Fisheries from the University of British Columbia. Anna has worked as a consultant for the Sea Around Us Project and has been involved with several environmental NGOs over the years, including Reserva YLT and CPAWS-BC. She is passionate about finding solutions to maintain marine ecosystem resilience and protect top predators in our oceans. 
+:::
+:::
+
+### Kris Jypson Esturas
+::: columns
+::: {.column width="25%"}
+<img src="Kris.jpg" style="width: 80%; object-fit: contain"/>
+:::
+::: {.column width="75%"}
+Kris is a budding marine scientist from the Philippines, with a strong interest in how we can better protect marine biodiversity under climate change. He holds an Erasmus Mundus Joint Master's Degree in Tropical Biodiversity and Ecosystems (TROPIMUNDO), where he explored how to integrate two types of climate-smart areas -- climate refugia and climate adaptation hotspots -- in the same conservation plan. Before starting his PhD, he worked for a marine conservation NGO in the Philippines, where he collaborated with local stakeholders to co-develop conservation plans that integrate climate and biodiversity data, stakeholder input, and existing management arrangements. Now for his PhD, Kris is interested in understanding how we can effectively capture and represent the temporal dynamics of climate risk to biodiversity when we design marine protected areas.
 :::
 :::
 
